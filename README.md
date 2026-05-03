@@ -3,7 +3,7 @@
 Code for the paper:
 
 **L1-Aware Feedback for LLM-Based Language Tutoring: A Framework for Interpreting Learner Errors**  
-Haein Jeon — HAIL Workshop @ AIED 2026
+Haein Jeon — HAIL Workshop @ AIED 2026 (Submitted)
 
 Layer-wise probing experiments examining whether L1 identity is decodable from multilingual LLM representations when processing learner English (ICNALE corpus, 4 Asian L1 groups).
 
